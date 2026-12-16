@@ -19,10 +19,8 @@ const config: GatsbyConfig = {
   plugins: [
     "gatsby-plugin-postcss", 
     "gatsby-plugin-image", 
-    "gatsby-plugin-sitemap", 
     "gatsby-plugin-sharp", 
     "gatsby-transformer-sharp",
-    "gatsby-plugin-robots-txt",
     {
       resolve: 'gatsby-plugin-manifest',
       options: {
@@ -46,7 +44,6 @@ const config: GatsbyConfig = {
     {
       resolve: 'gatsby-plugin-sitemap',
       options: {
-        output: '/sitemap',
         excludes: ['/dev-404-page/', '/404/', '/404.html'],
         resolveSiteUrl: () => 'https://www.pureaesthetic.ro',
       }
