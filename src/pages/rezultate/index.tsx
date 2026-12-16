@@ -163,8 +163,9 @@ const Results = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
+    pathname={location.pathname}
     title="Rezultate Pre/Post Operator"
     description="Vezi rezultatele impresionante ale procedurilor de chirurgie plastică și estetică. Galerie cu imagini pre și post operator cu pacienții noștri mulțumiți."
     keywords="rezultate chirurgie plastică, before after, galerie rezultate, proceduri estetice, rezultate lifting, rezultate botox, Timișoara"
