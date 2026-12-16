@@ -23,7 +23,6 @@ export const SEO: React.FC<SEOProps> = ({
   const defaultKeywords = "chirurgie plastică, chirurgie estetică, Timișoara, botox, acid hialuronic, blefaroplastie, lifting, liposucție, chirurgie mâinii, proceduri estetice";
   const author = "Pure Aesthetic Clinic";
   const siteUrl = "https://www.pureaesthetic.ro";
-  const defaultImage = "/src/images/purelogo.png";
   const twitterUsername = "@pureaesthetic";
   const lang = "ro";
   const locale = "ro_RO";
@@ -32,8 +31,8 @@ export const SEO: React.FC<SEOProps> = ({
     title: title || defaultTitle,
     description: description || defaultDescription,
     keywords: keywords || defaultKeywords,
-    image: image || `${siteUrl}${defaultImage}`,
-    url: `${siteUrl}${pathname || ""}`,
+    image: image ? (image.startsWith("http") ? image : `${siteUrl}${image}`) : undefined,
+    url: `${siteUrl}${(pathname || "/").split("?")[0].split("#")[0].replace(/\/+$/, "") || "/"}` + ((pathname || "").endsWith("/") || !pathname ? "" : "/"),
   };
 
   // Structured data for medical practice
@@ -93,10 +92,9 @@ export const SEO: React.FC<SEOProps> = ({
     <>
       <title>{seo.title}</title>
       <meta name="description" content={seo.description} />
-      <meta name="keywords" content={seo.keywords} />
       <meta property="og:title" content={seo.title} />
       <meta property="og:description" content={seo.description} />
-      <meta property="og:image" content={seo.image} />
+      {seo.image && <meta property="og:image" content={seo.image} />}
       <meta property="og:url" content={seo.url} />
       <meta property="og:type" content={article ? "article" : "website"} />
       <meta property="og:locale" content={locale} />
@@ -104,7 +102,8 @@ export const SEO: React.FC<SEOProps> = ({
       <meta name="twitter:creator" content={twitterUsername} />
       <meta name="twitter:title" content={seo.title} />
       <meta name="twitter:description" content={seo.description} />
-      <meta name="twitter:image" content={seo.image} />
+      {seo.image && <meta name="twitter:image" content={seo.image} />}
+      <link rel="canonical" href={seo.url} />
       <meta name="robots" content="index, follow" />
       <meta name="author" content={author} />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
