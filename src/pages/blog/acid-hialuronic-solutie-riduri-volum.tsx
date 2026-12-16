@@ -230,8 +230,9 @@ const AcidHialuronicBlog = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
+    pathname={location.pathname}
     title="Acid Hialuronic: Soluția pentru Riduri și Volum Facial"
     description="Află cum acidul hialuronic poate restaura volumul facial și reduce ridurile pentru un aspect mai tânăr și natural. Ghid complet cu indicații, tehnici și sfaturi de specialiști."
     keywords="acid hialuronic, volum facial, riduri, umplere riduri, buze volum, pomeți, tratament estetic, proceduri minim invazive"
