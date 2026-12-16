@@ -54,11 +54,11 @@ const Homopage = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
-    title="Acasă"
+    title="Chirurgie Plastică și Estetică în Timișoara | Pure Aesthetic"
     description="Clinică de chirurgie plastică, oculoplastică, estetică și chirurgia mâinii în Timișoara. Peste 15 ani de experiență în domeniu cu proceduri personalizate și tratamente de calitate."
-    keywords="chirurgie plastică, chirurgie estetică, Timișoara, botox, acid hialuronic, blefaroplastie, lifting, liposucție, chirurgie mâinii, proceduri estetice"
+    pathname={location.pathname}
   />
 );
 
