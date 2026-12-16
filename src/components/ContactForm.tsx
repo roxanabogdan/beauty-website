@@ -106,8 +106,11 @@ export const ContactForm = () => {
             value={formData.date}
             min={new Date().toISOString().slice(0, 16)}
             onChange={handleChange}
-            className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all duration-300 shadow-inner-3d hover:shadow-3d"
+            className="block box-border w-full min-w-0 max-w-full px-3 sm:px-4 py-3 text-sm sm:text-base bg-white border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all duration-300 shadow-inner-3d hover:shadow-3d"
           />
+          <p className="mt-2 text-xs sm:text-sm leading-relaxed text-gray-500">
+            *Data și ora selectate sunt orientative. Programarea finală poate varia în funcție de disponibilitate și de prioritatea cazului.
+          </p>
         </div>
 
         <div>
