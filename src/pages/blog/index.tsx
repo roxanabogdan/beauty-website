@@ -187,8 +187,9 @@ const Blog = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
+    pathname={location.pathname}
     title="Blog Medical - Ghiduri și Informații despre Proceduri Estetice"
     description="Descoperă cele mai noi informații despre procedurile estetice și chirurgicale în Timișoara. Ghiduri complete, sfaturi de specialiști și tot ce trebuie să știi."
     keywords="blog medical, proceduri estetice, botox Timișoara, acid hialuronic, blefaroplastie, lifting facial, liposucție, chirurgie plastică, ghiduri medicale"
