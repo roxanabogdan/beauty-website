@@ -292,8 +292,9 @@ const LiftingFacialBlog = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
+    pathname={location.pathname}
     title="Lifting Facial: Reversarea Procesului de Îmbătrânire"
     description="Descoperă cum liftingul facial poate restaura contururile și elimina semnele îmbătrânirii pentru un aspect mai tânăr. Ghid complet despre procedurile de lifting facial în Timișoara."
     keywords="lifting facial, facelift, chirurgie plastică, îmbătrânire, contururi faciale, Timișoara, proceduri estetice, chirurgie feței"
