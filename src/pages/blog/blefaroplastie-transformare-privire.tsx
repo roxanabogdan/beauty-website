@@ -249,8 +249,9 @@ const BlefaroplastieBlog = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
+    pathname={location.pathname}
     title="Blefaroplastie: Transformarea Privirii prin Chirurgie Oculoplastică"
     description="Totul despre blefaroplastie - de la indicații și tehnici la recuperare și rezultate. Ghid complet pentru pacienți despre chirurgia oculoplastică în Timișoara."
     keywords="blefaroplastie, chirurgie oculoplastică, pleoape, chirurgie ochi, Timișoara, chirurgie plastică, proceduri estetice, lifting pleoape"
