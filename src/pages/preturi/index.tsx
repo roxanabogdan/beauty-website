@@ -166,7 +166,6 @@ const Prices = () => {
 export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
     pathname={location.pathname}
-    pathname={location.pathname}
     title="Prețuri"
     description="Lista completă de prețuri pentru consultații, chirurgie plastică, estetică și tratamente minim invazive. Prețurile serviciilor clinicii din Timișoara."
     keywords="prețuri chirurgie plastică, consultații, blefaroplastie, botox, acid hialuronic, lifting, liposucție, Timișoara"
