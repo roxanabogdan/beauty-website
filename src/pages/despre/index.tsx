@@ -26,6 +26,7 @@ const About = () => {
 export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
     pathname={location.pathname}
+    pathname={location.pathname}
     title="Despre Noi"
     description="Aflați mai multe despre echipa noastră de medici specialiști în chirurgie plastică, oculoplastică și estetică. Peste 15 ani de experiență în domeniu."
     keywords="despre noi, echipa medicală, chirurgie plastică, medici specialiști, experiență, Timișoara"
