@@ -192,8 +192,9 @@ const BotoxBlog = () => {
   );
 };
 
-export const Head = () => (
+export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
+    pathname={location.pathname}
     title="Botox în Timișoara: Ghid Complet pentru Rezultate Naturale"
     description="Descoperă totul despre tratamentul cu toxina botulinică în Timișoara. De la indicații și contraindicatii la îngrijirea post-tratament. Ghid complet cu sfaturi de specialiști."
     keywords="botox Timișoara, toxina botulinică, riduri expresie, tratament estetic, proceduri minim invazive, clinica estetica Timișoara"
